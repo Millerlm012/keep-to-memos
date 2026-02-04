@@ -1,0 +1,6 @@
+*.db
+*.zip
+__pycache__
+Takeout
+.DS_Store
+
